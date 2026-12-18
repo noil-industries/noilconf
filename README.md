@@ -20,6 +20,9 @@ make OUTPUT=build
 ./build/noilconf check tests/etc/noil/conf/index.conf
 ```
 
-Run `make OUTPUT=build check` with a compatible `noilpm` on your `PATH` to
-exercise package installation in a temporary directory. See the
+Run `make OUTPUT=build check-parser` to test parsing and includes without
+installing or building noilpm. Run `make OUTPUT=build check-integration` to
+test package installation in a temporary directory. The integration tests
+build the sibling noilpm source when present or use a compatible `noilpm`
+on your `PATH`. Run `make OUTPUT=build check` for both suites. See the
 [configuration guide](docs/README.md) for syntax and include examples.
